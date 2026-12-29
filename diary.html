@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ブログ・日記｜サイト名</title>
+<style>
+  /* ブログエリア用のシンプルなスタイル（既存のCSSファイルに移してもOKです） */
+  .blog-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: sans-serif;
+    line-height: 1.8;
+    color: #333;
+  }
+  .blog-entry {
+    border-bottom: 1px solid #ddd;
+    padding: 30px 0;
+  }
+  .blog-entry:first-of-type {
+    padding-top: 10px;
+  }
+  .entry-date {
+    display: block;
+    font-size: 0.9em;
+    color: #777;
+    margin-bottom: 5px;
+  }
+  .entry-title {
+    font-size: 1.4em;
+    margin: 0 0 15px 0;
+    padding-left: 10px;
+    border-left: 4px solid #555; /* 見出しの左線 */
+  }
+  .entry-body p {
+    margin: 0 0 1em 0;
+  }
+  .entry-body img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 4px;
+    margin: 10px 0;
+  }
+</style>
+</head>
+<body>
+
+<div class="blog-container">
+  <h1>日記・お知らせ</h1>
+
+  <!-- ▼▼▼ 新しい記事を追加するときは、この <article> から </article> までをコピーして上に貼り付けます ▼▼▼ -->
+  <article class="blog-entry">
+    <time class="entry-date" datetime="2026-12-29">2026年12月29日</time>
+    <h2 class="entry-title">ホームページをリニューアルしました</h2>
+    <div class="entry-body">
+      <p>いつもご覧いただきありがとうございます。この度、ホームページを新しくいたしました。</p>
+      <p>今後の最新情報や日々の出来事は、こちらのページで随時更新していきます。</p>
+    </div>
+  </article>
+  <!-- ▲▲▲ ここまでが1記事分 ▲▲▲ -->
+
+  <!-- ▼ 2つ目の記事サンプル（画像を入れる場合の例） ▼ -->
+  <article class="blog-entry">
+    <time class="entry-date" datetime="2026-12-20">2026年12月20日</time>
+    <h2 class="entry-title">写真を載せる場合のサンプル記事</h2>
+    <div class="entry-body">
+      <p>文章の途中に写真を入れたい場合は、以下のように img タグを記述します。</p>
+      <!-- 画像を表示したい場合は、下のコメントアウト（<!-- と -->）を外して画像パスを指定してください -->
+      <!-- <img src="images/sample.jpg" alt="サンプル写真"> -->
+      <p>今後ともよろしくお願いいたします。</p>
+    </div>
+  </article>
+
+</div>
+
+</body>
+</html>
