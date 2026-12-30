@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://claygym.github.io/sitemap.xml
